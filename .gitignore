@@ -1,0 +1,26 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment variables & secrets (NEVER commit .env)
+.env
+.env.local
+
+# Generated scan reports and SQLite history
+output/reports/*
+!output/reports/.gitkeep
+output/*.db
+output/*.sqlite*
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
