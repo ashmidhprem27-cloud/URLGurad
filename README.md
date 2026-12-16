@@ -42,14 +42,17 @@ URLGuard is a Python-based command-line cybersecurity tool designed to analyse U
 
 ---
 
-## 4. Installation on Kali Linux
+## 4. Installation
+
+### Kali Linux
 
 ```bash
 # 1. Update packages and install system dependencies (libmagic for python-magic)
-sudo apt update && sudo apt install -y python3 python3-venv python3-pip libmagic1
+sudo apt update && sudo apt install -y git python3 python3-venv python3-pip libmagic1
 
-# 2. Navigate to the project directory
-cd URLGuard
+# 2. Clone the repository and enter the directory
+git clone https://github.com/ashmidhprem27-cloud/URLGurad.git
+cd URLGurad
 
 # 3. Create and activate a Python virtual environment
 python3 -m venv venv
@@ -57,6 +60,22 @@ source venv/bin/activate
 
 # 4. Install Python dependencies
 pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+### Windows (PowerShell)
+
+```powershell
+# 1. Clone the repository and enter the directory
+git clone https://github.com/ashmidhprem27-cloud/URLGurad.git
+cd URLGurad
+
+# 2. Create and activate a Python virtual environment
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+
+# 3. Install Python dependencies
+python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
